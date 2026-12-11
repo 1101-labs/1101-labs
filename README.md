@@ -66,9 +66,21 @@ $ whoami
 
 *Every contribution fuels the fleet.*
 
+
+## CONTRIBUTION BATTLEFIELD
+
+<i>Every contribution fuels the fleet.</i>
+
 <img src="assets/space-shooter.gif" width="100%" alt="GitHub contribution space shooter">
 
 </div>
+
+<img src="assets/space-shooter.gif" width="100%" alt="GitHub contribution space shooter">
+
+</div>
+
+
+
 
 ---
 
