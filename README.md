@@ -75,10 +75,6 @@ $ whoami
 
 </div>
 
-<img src="assets/space-shooter.gif" width="100%" alt="GitHub contribution space shooter">
-
-</div>
-
 
 
 
