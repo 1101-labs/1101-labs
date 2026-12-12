@@ -64,9 +64,6 @@ $ whoami
 
 <div align="center">
 
-*Every contribution fuels the fleet.*
-
-
 ## CONTRIBUTION BATTLEFIELD
 
 <i>Every contribution fuels the fleet.</i>
